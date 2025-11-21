@@ -1,0 +1,39 @@
+{
+    "name": "Gestor de Repostería Amapola",
+    "short_name": "Gestor Amapola",
+    "description": "Aplicación para gestionar los productos, ingredientes y recetas de la repostería Amapola.",
+    "start_url": "/Reposteria_PWA/index.php",
+    "scope": "/Reposteria_PWA/",
+    "display": "standalone",
+    "background_color": "#FFFBF7",
+    "theme_color": "#F26522",
+    "orientation": "portrait-primary",
+    "icons": [
+        {
+            "src": "assets/img/icons/icon-16x16.png",
+            "type": "image/png",
+            "sizes": "16x16"
+        },
+        {
+            "src": "assets/img/icons/icon-32x32.png",
+            "type": "image/png",
+            "sizes": "32x32"
+        },
+        {
+            "src": "assets/img/icons/icon-180x180.png",
+            "type": "image/png",
+            "sizes": "180x180"
+        },
+        {
+            "src": "assets/img/icons/icon-192x192.png",
+            "type": "image/png",
+            "sizes": "192x192"
+        },
+        {
+            "src": "assets/img/icons/icon-512x512.png",
+            "type": "image/png",
+            "sizes": "512x512"
+        }
+    ],
+    "gcm_sender_id": "103953800507"
+}

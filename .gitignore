@@ -1,0 +1,22 @@
+# --- Dependencias (Se reinstalan, no se suben) ---
+/vendor/
+/node_modules/
+
+# --- Seguridad (¡CRÍTICO!) ---
+# Nunca subas tus llaves privadas o contraseñas reales
+/api/firebase-creds.json
+
+# --- Archivos del Sistema y Entorno ---
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# --- Logs y Archivos Temporales ---
+*.log
+/temp/
+/tmp/
+
+# --- Configuración de Editores (Opcional) ---
+.vscode/
+.idea/

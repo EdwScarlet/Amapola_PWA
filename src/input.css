@@ -1,0 +1,22 @@
+@import "tailwindcss";
+
+@layer utilities {
+  /* --- Colores de Marca --- */
+  .bg-brand-cream {
+    background-color: #FDF8F0;
+  }
+  .text-brand-brown {
+    color: #4F4239;
+  }
+  .bg-brand-accent {
+    background-color: #D9A98E;
+  }
+  .hover\:bg-brand-dark-accent:hover {
+    background-color: #BF8A6B;
+  }
+
+  /* --- Fuentes de Marca --- */
+  .font-serif-display {
+    font-family: 'Playfair Display', serif;
+  }
+}
